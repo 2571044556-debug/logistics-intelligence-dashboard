@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "cluster": 1,
+    "label": "货架_升降_输送",
+    "keywords": ["货架", "升降", "输送", "托盘", "轨道", "仓储"],
+    "count": 3245,
+    "clusteringIndex": 1,
+    "topicwordsIndex": 1
+  },
+  {
+    "id": 2,
+    "cluster": 1,
+    "label": "移动_升降_货架",
+    "keywords": ["移动", "升降", "货架", "货叉", "方向", "驱动"],
+    "count": 2890,
+    "clusteringIndex": 1,
+    "topicwordsIndex": 1
+  },
+  {
+    "id": 3,
+    "cluster": 2,
+    "label": "容器_订单_目标",
+    "keywords": ["容器", "订单", "目标", "分拣", "配送", "追踪"],
+    "count": 4120,
+    "clusteringIndex": 1,
+    "topicwordsIndex": 1
+  },
+  {
+    "id": 4,
+    "cluster": 2,
+    "label": "信息_管理_物料",
+    "keywords": ["信息", "管理", "物料", "系统", "库存", "调度"],
+    "count": 5670,
+    "clusteringIndex": 1,
+    "topicwordsIndex": 1
+  },
+  {
+    "id": 5,
+    "cluster": 1,
+    "label": "放置_带动_货架",
+    "keywords": ["放置", "带动", "货架", "机械", "传动", "定位"],
+    "count": 2156,
+    "clusteringIndex": 2,
+    "topicwordsIndex": 2
+  },
+  {
+    "id": 6,
+    "cluster": 2,
+    "label": "单元_物料_智能",
+    "keywords": ["单元", "物料", "智能", "自动化", "识别", "优化"],
+    "count": 3780,
+    "clusteringIndex": 2,
+    "topicwordsIndex": 2
+  },
+  {
+    "id": 7,
+    "cluster": 1,
+    "label": "方向_货架_货叉",
+    "keywords": ["方向", "货架", "货叉", "叉车", "搬运", "存取"],
+    "count": 2567,
+    "clusteringIndex": 2,
+    "topicwordsIndex": 2
+  },
+  {
+    "id": 8,
+    "cluster": 1,
+    "label": "托盘_升降_轨道",
+    "keywords": ["托盘", "升降", "轨道", "输送线", "堆垛", "搬运"],
+    "count": 2934,
+    "clusteringIndex": 2,
+    "topicwordsIndex": 2
+  },
+  {
+    "id": 9,
+    "cluster": 1,
+    "label": "升降_货架_放置",
+    "keywords": ["升降", "货架", "放置", "取放", "机械臂", "抓取"],
+    "count": 1876,
+    "clusteringIndex": 2,
+    "topicwordsIndex": 2
+  },
+  {
+    "id": 10,
+    "cluster": 1,
+    "label": "表面_底座_电机",
+    "keywords": ["表面", "底座", "电机", "传动", "驱动", "结构"],
+    "count": 2345,
+    "clusteringIndex": 3,
+    "topicwordsIndex": 3
+  },
+  {
+    "id": 11,
+    "cluster": 2,
+    "label": "仓库_智能_货架",
+    "keywords": ["仓库", "智能", "货架", "WMS", "物联网", "传感器"],
+    "count": 4521,
+    "clusteringIndex": 3,
+    "topicwordsIndex": 3
+  },
+  {
+    "id": 12,
+    "cluster": 2,
+    "label": "信息_智能_管理",
+    "keywords": ["信息", "智能", "管理", "决策", "预测", "算法"],
+    "count": 5234,
+    "clusteringIndex": 3,
+    "topicwordsIndex": 3
+  },
+  {
+    "id": 13,
+    "cluster": 2,
+    "label": "机器人_货架_货箱",
+    "keywords": ["机器人", "货架", "货箱", "AGV", "穿梭车", "拣选"],
+    "count": 3987,
+    "clusteringIndex": 3,
+    "topicwordsIndex": 3
+  },
+  {
+    "id": 14,
+    "cluster": 2,
+    "label": "信息_数据_入库",
+    "keywords": ["信息", "数据", "入库", "出库", "追溯", "数字化"],
+    "count": 4890,
+    "clusteringIndex": 3,
+    "topicwordsIndex": 3
+  },
+  {
+    "id": 15,
+    "cluster": 2,
+    "label": "目标_信息_任务",
+    "keywords": ["目标", "信息", "任务", "调度", "路径", "规划"],
+    "count": 3456,
+    "clusteringIndex": 4,
+    "topicwordsIndex": 4
+  },
+  {
+    "id": 16,
+    "cluster": 1,
+    "label": "带动_移动_放置",
+    "keywords": ["带动", "移动", "放置", "传送", "联动", "机构"],
+    "count": 1987,
+    "clusteringIndex": 4,
+    "topicwordsIndex": 4
+  },
+  {
+    "id": 17,
+    "cluster": 2,
+    "label": "取放_容器_目标",
+    "keywords": ["取放", "容器", "目标", "拣货", "码垛", "包装"],
+    "count": 2765,
+    "clusteringIndex": 4,
+    "topicwordsIndex": 4
+  },
+  {
+    "id": 18,
+    "cluster": 2,
+    "label": "目标_信息_任务",
+    "keywords": ["目标", "信息", "任务", "协同", "分配", "执行"],
+    "count": 3123,
+    "clusteringIndex": 4,
+    "topicwordsIndex": 4
+  },
+  {
+    "id": 19,
+    "cluster": 1,
+    "label": "电机_升降_底座",
+    "keywords": ["电机", "升降", "底座", "液压", "传动", "支撑"],
+    "count": 2234,
+    "clusteringIndex": 5,
+    "topicwordsIndex": 5
+  },
+  {
+    "id": 20,
+    "cluster": 1,
+    "label": "电机_升降_托盘",
+    "keywords": ["电机", "升降", "托盘", "举升", "载具", "转运"],
+    "count": 2654,
+    "clusteringIndex": 5,
+    "topicwordsIndex": 5
+  }
+]
